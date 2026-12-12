@@ -1,0 +1,57 @@
+city,day,period,density_vehicles_per_km_lane,speed_km_per_hour,flow_vehicles_per_hour_lane,data_type,model
+Trichy,Monday,Morning Peak,44.5,37.75,1679.85,Simulated,Greenshields
+Trichy,Monday,Midday,31.8,44.1,1402.46,Simulated,Greenshields
+Trichy,Monday,Evening Peak,55.93,32.04,1791.71,Simulated,Greenshields
+Trichy,Monday,Night,20.39,49.8,1015.71,Simulated,Greenshields
+Trichy,Tuesday,Morning Peak,42.72,38.64,1650.77,Simulated,Greenshields
+Trichy,Tuesday,Midday,28.02,45.99,1288.77,Simulated,Greenshields
+Trichy,Tuesday,Evening Peak,52.13,33.93,1769.05,Simulated,Greenshields
+Trichy,Tuesday,Night,21.06,49.47,1042.02,Simulated,Greenshields
+Trichy,Wednesday,Morning Peak,46.3,36.85,1706.22,Simulated,Greenshields
+Trichy,Wednesday,Midday,31.43,44.28,1391.94,Simulated,Greenshields
+Trichy,Wednesday,Evening Peak,54.18,32.91,1783.08,Simulated,Greenshields
+Trichy,Wednesday,Night,22.28,48.86,1088.59,Simulated,Greenshields
+Trichy,Thursday,Morning Peak,46.78,36.61,1712.61,Simulated,Greenshields
+Trichy,Thursday,Midday,29.15,45.43,1324.12,Simulated,Greenshields
+Trichy,Thursday,Evening Peak,54.28,32.86,1783.63,Simulated,Greenshields
+Trichy,Thursday,Night,18.93,50.53,956.78,Simulated,Greenshields
+Trichy,Friday,Morning Peak,47.82,36.09,1725.79,Simulated,Greenshields
+Trichy,Friday,Midday,32.5,43.75,1421.85,Simulated,Greenshields
+Trichy,Friday,Evening Peak,59.13,30.44,1799.62,Simulated,Greenshields
+Trichy,Friday,Night,20.76,49.62,1030.3,Simulated,Greenshields
+Trichy,Saturday,Morning Peak,43.2,38.4,1658.84,Simulated,Greenshields
+Trichy,Saturday,Midday,27.06,46.47,1257.41,Simulated,Greenshields
+Trichy,Saturday,Evening Peak,51.42,34.29,1763.18,Simulated,Greenshields
+Trichy,Saturday,Night,18.47,50.77,937.44,Simulated,Greenshields
+Trichy,Sunday,Morning Peak,36.72,41.64,1529.12,Simulated,Greenshields
+Trichy,Sunday,Midday,25.74,47.13,1213.15,Simulated,Greenshields
+Trichy,Sunday,Evening Peak,43.9,38.05,1670.37,Simulated,Greenshields
+Trichy,Sunday,Night,16.46,51.77,852.0,Simulated,Greenshields
+Madurai,Monday,Morning Peak,50.37,34.82,1753.63,Simulated,Greenshields
+Madurai,Monday,Midday,30.19,44.91,1355.56,Simulated,Greenshields
+Madurai,Monday,Evening Peak,62.43,28.78,1797.05,Simulated,Greenshields
+Madurai,Monday,Night,20.68,49.66,1027.05,Simulated,Greenshields
+Madurai,Tuesday,Morning Peak,47.26,36.37,1718.85,Simulated,Greenshields
+Madurai,Tuesday,Midday,33.16,43.42,1439.69,Simulated,Greenshields
+Madurai,Tuesday,Evening Peak,62.62,28.69,1796.56,Simulated,Greenshields
+Madurai,Tuesday,Night,22.79,48.6,1107.84,Simulated,Greenshields
+Madurai,Wednesday,Morning Peak,50.22,34.89,1752.16,Simulated,Greenshields
+Madurai,Wednesday,Midday,31.03,44.48,1380.39,Simulated,Greenshields
+Madurai,Wednesday,Evening Peak,63.98,28.01,1792.09,Simulated,Greenshields
+Madurai,Wednesday,Night,22.2,48.9,1085.6,Simulated,Greenshields
+Madurai,Thursday,Morning Peak,48.99,35.51,1739.37,Simulated,Greenshields
+Madurai,Thursday,Midday,32.3,43.85,1416.37,Simulated,Greenshields
+Madurai,Thursday,Evening Peak,60.76,29.62,1799.71,Simulated,Greenshields
+Madurai,Thursday,Night,23.86,48.07,1146.85,Simulated,Greenshields
+Madurai,Friday,Morning Peak,53.04,33.48,1775.75,Simulated,Greenshields
+Madurai,Friday,Midday,35.21,42.39,1492.73,Simulated,Greenshields
+Madurai,Friday,Evening Peak,66.21,26.9,1780.74,Simulated,Greenshields
+Madurai,Friday,Night,23.84,48.08,1146.24,Simulated,Greenshields
+Madurai,Saturday,Morning Peak,47.69,36.16,1724.19,Simulated,Greenshields
+Madurai,Saturday,Midday,29.14,45.43,1323.81,Simulated,Greenshields
+Madurai,Saturday,Evening Peak,60.78,29.61,1799.7,Simulated,Greenshields
+Madurai,Saturday,Night,22.0,49.0,1078.02,Simulated,Greenshields
+Madurai,Sunday,Morning Peak,42.76,38.62,1651.36,Simulated,Greenshields
+Madurai,Sunday,Midday,27.82,46.09,1282.2,Simulated,Greenshields
+Madurai,Sunday,Evening Peak,51.23,34.38,1761.56,Simulated,Greenshields
+Madurai,Sunday,Night,19.73,50.14,989.06,Simulated,Greenshields
